@@ -87,6 +87,30 @@ This project fulfills the assignment requirements by showing:
 
 [Link to video demonstration showing agent automation in action]
 
+---
+
+## 🎁 BONUS: Gmail MCP Agent
+
+### Additional Files
+- **`talk2gmail.py`** - AI agent that autonomously sends emails
+- **`mcp_server_gmail.py`** - MCP server with Gmail API tools
+
+### Gmail Setup
+1. Create Google Cloud project and enable Gmail API
+2. Create OAuth credentials and download as `credentials.json`
+3. Add your email as test user in OAuth consent screen
+4. Run: `python talk2gmail.py`
+
+### Gmail Agent Features
+✅ **Autonomous Email Sending** - Agent decides what to write  
+✅ **Gmail API Integration** - Real email delivery via Google  
+✅ **OAuth Authentication** - Secure credential handling  
+✅ **MCP Tools** - `send_email` and `get_my_email`
+
+The Gmail agent demonstrates the same agentic principles with email automation!
+
+---
+
 ## Author
 
 Neeraj MG - Session 4 MCP Assignment

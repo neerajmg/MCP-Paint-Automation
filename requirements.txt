@@ -6,3 +6,6 @@ pyautogui==0.9.54
 pywin32==311
 pywinauto==0.6.9
 keyboard==0.13.5
+google-auth-oauthlib==1.2.2
+google-auth-httplib2==0.2.0
+google-api-python-client==2.184.0

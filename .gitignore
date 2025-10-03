@@ -24,6 +24,10 @@ mcp_drawing.png
 .env
 *.key
 
+# Gmail OAuth credentials
+credentials.json
+token.pickle
+
 # OS specific
 .DS_Store
 Thumbs.db
