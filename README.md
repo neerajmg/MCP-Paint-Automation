@@ -12,7 +12,7 @@ Model Context Protocol (MCP) is a standardized way for AI models to interact wit
 ## Project Structure
 
 ### Main Files
-- **`agentic_paint.py`** - The AI agent that autonomously controls Paint
+- **`talk2mcp.py`** - The AI agent that autonomously controls Paint
 - **`mcp_server_image.py`** - MCP server with tools for creating drawings
 - **`mcp_client.py`** - Basic MCP client example
 - **`mcp_drawing.png`** - Generated drawing output
@@ -59,7 +59,7 @@ $env:ANTHROPIC_API_KEY = "your-api-key-here"
 
 2. Run the agent:
 ```bash
-python agentic_paint.py
+python talk2mcp.py
 ```
 
 ## What You'll See
