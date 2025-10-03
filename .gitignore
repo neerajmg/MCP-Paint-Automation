@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Generated outputs
+mcp_drawing.png
+*.png
+
+# Environment variables
+.env
+*.key
+
+# OS specific
+.DS_Store
+Thumbs.db
